@@ -1,12 +1,14 @@
 ---
-title: 'Postdoc at UMB'
+title: 'NIH T32 Postdoc in Baltimore'
 date: 2023-03-13
-permalink: /posts/2023/03/umb/
+permalink: /news/postdoc
 tags:
   - training
   - postdoc
 
 ---
+
+I was awarded an NIH T32 Postdoctoral Fellowship from the University of Maryland and the NIH!
 
 I have accepted a position at the University of Maryland, Baltimore, in [Alex MacKerell's lab](http://mackerell.umaryland.edu/) in the School of Pharmacy. In addition, I have been awarded funding through the [Cancer Biology T-32 training grant](https://lifesciences.umaryland.edu/molecularmedicine/Cancer-Biology-T-32-Training-Grant/). I will utilize [simulation techniques devleoped by Alex's group](https://www.youtube.com/watch?v=x27lnGC-U5E&ab_channel=UMBCVIP) to identify drug-like small molecules for targeting ion channels (BK in particular) in cancer cells.
 <br/><img src="/images/UMB_Pharmacy.png" height="150" /><br>

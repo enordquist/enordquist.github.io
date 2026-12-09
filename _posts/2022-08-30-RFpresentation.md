@@ -1,11 +1,13 @@
 ---
-title: 'ResearchFest Presentation'
+title: 'ResearchFest Talk and Award'
 date: 2022-08-30
-permalink: /posts/2022/08/ResearchFest
+permalink: /news/umass-researchfest
 tags:
   - teaching
   - outreach
 ---
+
+I gave a competitive talk and won an award at the UMass Chemistry ResearchFest symposium.
 
 <br/><img src="/images/rf2022/erik4.jpg"        width="500"><br>
 For my recent presentation at the UMass Chemistry ResearchFest, I was awarded the second-place award, a great honor and a generous monetary prize. I was among 4 student speakers selected for the highly-competitive presentations each year. One senior student per lab can be nominated. I was following in the tradition of the great Xiaorong Liu, who spoke at my first ResearchFest in 2018. 
