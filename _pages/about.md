@@ -8,6 +8,10 @@ redirect_from:
   - /about.html
 ---
 
+<div style="text-align: justify">
+Erik Nordquist, Ph.D. is a postdoctoral research fellow at the University of Maryland, Baltimore, where he is developing methods in computer-aided drug design. He earned his Ph.D. in Chemistry at the University of Massachusetts, Amherst in the lab of Jianhan Chen, studying computational biophysics and the functional role of water in gating of the big-conductance (BK) potassium channel. He is committed to being an excellent Teacher-Scholar equally passionate about undergraduate education and undergraduate-focused research experience.
+</div>
+
 What am I doing: Postdoc at University of Maryland, Baltimore
 -----
 
@@ -20,7 +24,7 @@ I am currently a postdoc in Alex MacKerell's <a href="https://mackerell.umarylan
 Long-term goal: Professor
 ---
 <div style="text-align: justify">
-I am working towards becoming a professor particularly at a Primarily-Undergraduate Institution. I'm excited to teach introductory classes, physical chemistry, biophysics, etc, and train undergraduates in the exciting world of computational biophysics. My research interests center on using molecular dynamics simulations to study how biological processes are affected in confined environments (pores, pockets, cavities). I currently have experience mentoring research projects while <a href="teaching/mentoring">mentoring undergraduates</a> and <a href="posts/2022/12/1stclass">guiding first-years through mini-projects</a>.
+I am working towards becoming a professor particularly at a Primarily-Undergraduate Institution. I'm excited to teach introductory classes, physical chemistry, biophysics, etc, and train undergraduates in the exciting world of computational biophysics. <a href="https://nordquistlab.org">My research</a> will focus on using molecular dynamics simulations to study how biological processes are affected in confined environments (pores, pockets, cavities). I currently have experience mentoring research projects while <a href="teaching/mentoring">mentoring undergraduates</a> and <a href="posts/2022/12/1stclass">guiding first-years through mini-projects</a>.
 </div>
 
 
